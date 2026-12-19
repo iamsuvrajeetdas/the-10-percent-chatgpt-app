@@ -1,0 +1,40 @@
+{
+  "name": "the-10-percent-chatgpt-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Privacy-first ChatGPT App prototype for The 10% trust network.",
+  "scripts": {
+    "build": "vite build && tsc --noEmit",
+    "dev:web": "vite",
+    "dev:server": "tsx watch server/src/server.ts",
+    "start": "tsx server/src/server.ts",
+    "test": "tsx --test server/src/*.test.ts",
+    "check": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.536.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.18",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^4.5.2",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.1",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}
