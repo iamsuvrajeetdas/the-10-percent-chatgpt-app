@@ -10,6 +10,17 @@ A privacy-first MCP server and React widget for the narrow V1 loop:
 
 This is a working product prototype, not a production trust database. The demo uses synthetic people, an in-memory store, and an explicitly labeled authorized demo member.
 
+## How it works
+
+```mermaid
+flowchart LR
+  C[ChatGPT] -->|search_private_network| S[MCP server]
+  S --> St[(In-memory demo store)]
+  C -->|open_the_10_percent| W[React widget]
+  W -->|contribute, request context, water flower| S
+  S -->|aggregate counts only, no names| W
+```
+
 ## Architecture decision
 
 Primary archetype: **`interactive-decoupled`**.
